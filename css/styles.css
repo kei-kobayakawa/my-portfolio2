@@ -193,6 +193,7 @@ main {
   .kaisha td {
   border: 1px solid #ccc;
   padding: 20px;
+  text-align: left;
   }
   
   .kaisha th {
@@ -205,5 +206,7 @@ main {
   .kaisha tr,
   .kaisha td,
   .kaisha th {display:block;}
-  .kaisha th {width:auto;}
+  .kaisha th {text-align: left;}
+  .kaisha td {text-align: left;}
+
   }
